@@ -1,0 +1,22 @@
+:root {
+  --primary-blue: #0984e3;
+  --medical-green: #55efc4;
+  --alert-red: #ff7675;
+  --bg-light: #f5f6fa;
+  --text-dark: #2d3436;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: var(--bg-light);
+  color: var(--text-dark);
+}
+
+.main-nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem 2rem;
+  background: white;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
